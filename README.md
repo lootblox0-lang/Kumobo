@@ -18,6 +18,8 @@ Free, no ads, no account. Your boards stay on your device.
 
 🎨 **Make it yours:** light, dark or your own colours, rounded or blocky corners, and a plus button, side bar or bottom bar.
 
+💻 **Theme code:** restyle all of Kumobo with your own CSS and watch it change as you type. Add your own wallpapers and fonts, and share themes with a code.
+
 ⏰ **Timers that actually ring:** even when Kumobo is closed on Android or minimised on Windows.
 
 🔒 **Private by default:** no account and no cloud. Back up your boards to a file whenever you want.
@@ -29,17 +31,40 @@ Free, no ads, no account. Your boards stay on your device.
 Get the latest version from [Releases](https://github.com/lootblox0-lang/Kumobo/releases/latest).
 
 **Android** (7 or newer)
-1. Download **Kumobo-0.2.0.apk** on your phone.
+1. Download **Kumobo-0.3.0.apk** on your phone.
 2. Open it. If your phone asks, allow installing apps from your browser or files app.
 3. Tap **Install**.
 
 **Windows** (10 or 11)
-1. Download **Kumobo-Setup-0.2.0.exe** and open it.
+1. Download **Kumobo-Setup-0.3.0.exe** and open it.
 2. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
 3. Click **Next**, **Install** and **Finish**. No admin password needed.
 
-**Browser**
-Download **Kumobo-0.2.0.html** and open it in any browser. It works offline.
+## Theme code
+
+![Themes made with theme code](kumobo-themes.png)
+
+1. Open **Settings → Theme code → Write**.
+2. Pick an example (Glass, Terminal, Sakura, Notebook or Wallpaper) or start fresh.
+3. Change anything. The board updates live behind the editor.
+4. Tap **Save**.
+
+Good to know:
+- It's plain CSS on top of your Light, Dark or Custom colours. **Help** in the editor lists everything you can style, like `#wall` for the wallpaper or `.wg` for widgets.
+- Add pictures and fonts in **Files**. They stay on your device.
+- Themes can't run code or load anything from the internet, so a theme a friend sends you is safe to try.
+- The editor itself can't be styled, so a broken theme can always be fixed.
+- If a theme ever hides everything, use **Safe mode**: long-press the app icon on Android, or right-click Kumobo on the Windows taskbar (pressing **Esc** five times works too).
+
+![The theme editor on Windows](kumobo-theme-editor.png)
+
+## Make widgets and themes with AI
+
+Describe a widget to Claude, ChatGPT or Gemini and get one that matches your theme, ready to paste in: see [AI-WIDGET-MAKER.md](AI-WIDGET-MAKER.md).
+
+Send a picture you love or describe a vibe, and get a whole theme coded for you: see [AI-THEME-MAKER.md](AI-THEME-MAKER.md).
+
+Setup takes a minute.
 
 ## Moving your boards
 
